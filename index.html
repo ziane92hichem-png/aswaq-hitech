@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أسواق | Aswaq — أنشئ متجرك الإلكتروني بلا كود</title>
+<meta name="description" content="أسواق: منصة عربية لإنشاء المتاجر الإلكترونية في دقائق وبلا كود. قوالب جاهزة، دفع عند الاستلام، توصيل للولايات، طلبات عبر واتساب، رابط نشر فوري وتحميل متجرك ملفاً مستقلاً. مجاني وبلا عمولة.">
+<meta name="theme-color" content="#0c1f16">
+<meta property="og:title" content="أسواق — أنشئ متجرك الإلكتروني بلا كود">
+<meta property="og:description" content="ابني متجرك، عدّل منتجاتك، وانشر رابطك في دقائق. دفع عند الاستلام وطلبات واتساب.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<div id="storefront" hidden></div>
+
+<div id="platform">
+<header class="topbar">
+  <a class="brand" href="#" aria-label="أسواق — الرئيسية">
+    <img src="icon.svg" alt="" width="40" height="40">
+    <span class="brand-text"><strong>أسواق</strong><small>Aswaq · منشئ المتاجر</small></span>
+  </a>
+  <nav class="topnav" aria-label="التنقل الرئيسي">
+    <a href="#builder">المنشئ</a>
+    <a href="#templates">القوالب</a>
+    <a href="#features">المميزات</a>
+    <a href="#pricing">السعر</a>
+    <a href="#faq">الأسئلة</a>
+  </nav>
+  <a class="btn btn-amber btn-sm" href="#builder">أنشئ متجرك</a>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-kicker">منصة عربية لصناعة المتاجر · HiTech AI</p>
+      <h1>متجرك أونلاين،<br>يتبنى <span class="hl">في دقائق</span><br>وبلا سطر كود.</h1>
+      <p class="hero-lead">اختار قالب، بدّل الاسم والمنتجات والأسعار، وشوف متجرك يتبدّل قدامك مباشرة. كي تكمل، انشر رابطك ولا حمّل متجرك ملفاً جاهزاً. الزبون يطلب، يخلّص عند الاستلام، والطلب يوصلك في واتساب.</p>
+      <div class="hero-cta">
+        <a class="btn btn-amber btn-lg" href="#builder">ابدأ البناء الآن</a>
+        <a class="btn btn-ghost-light btn-lg" href="#templates">شوف القوالب</a>
+      </div>
+      <ul class="hero-points">
+        <li>مجاني وبلا عمولة على مبيعاتك</li>
+        <li>الدفع عند الاستلام + توصيل للولايات</li>
+        <li>بلا حساب وبلا بطاقة بنكية</li>
+      </ul>
+    </div>
+    <div class="hero-demo" aria-label="معاينة تجريبية لمتجر">
+      <div class="demo-phone">
+        <div class="demo-head">
+          <span class="demo-logo" id="demoLogo">ع</span>
+          <div><strong id="demoName">عطور الأطلس</strong><small id="demoTag">عطور أصلية · توصيل 69 ولاية</small></div>
+          <span class="demo-cart">السلة <b id="demoCartCount">0</b></span>
+        </div>
+        <div class="demo-chips" role="tablist" aria-label="قطاعات تجريبية">
+          <button type="button" class="chip is-on" data-demo="perfume">عطور</button>
+          <button type="button" class="chip" data-demo="fashion">ملابس</button>
+          <button type="button" class="chip" data-demo="tech">إلكترونيات</button>
+          <button type="button" class="chip" data-demo="sweets">حلويات</button>
+        </div>
+        <div class="demo-products" id="demoProducts"></div>
+        <p class="demo-note">هذي معاينة حية — جرّب تضيف للسلة، ومن بعد ابنِ متجرك الحقيقي لتحت.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+<section class="section builder-section" id="builder">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>منشئ المتجر</h2>
+      <p>أربع خطوات برك. كل تعديل يبان في المعاينة في نفس اللحظة، وخدمتك تتخزّن وحدها في متصفحك.</p>
+    </div>
+
+    <div class="studio">
+      <div class="editor">
+        <div class="steps" role="tablist" aria-label="خطوات إنشاء المتجر">
+          <button type="button" class="step is-on" data-step="store" role="tab" aria-selected="true"><span>1</span>المتجر</button>
+          <button type="button" class="step" data-step="design" role="tab" aria-selected="false"><span>2</span>التصميم</button>
+          <button type="button" class="step" data-step="products" role="tab" aria-selected="false"><span>3</span>المنتجات</button>
+          <button type="button" class="step" data-step="publish" role="tab" aria-selected="false"><span>4</span>النشر</button>
+        </div>
+
+        <div class="panel is-on" data-panel="store">
+          <label class="field"><span>اسم المتجر</span>
+            <input id="fName" type="text" maxlength="40" placeholder="مثال: عطور الأطلس" autocomplete="off">
+          </label>
+          <label class="field"><span>وصف قصير يبان تحت الاسم</span>
+            <input id="fTagline" type="text" maxlength="80" placeholder="مثال: عطور أصلية بأسعار الجملة" autocomplete="off">
+          </label>
+          <div class="field-row">
+            <label class="field"><span>القطاع</span>
+              <select id="fCategory">
+                <option value="perfume">عطور وتجميل</option>
+                <option value="fashion">ملابس وأحذية</option>
+                <option value="tech">إلكترونيات</option>
+                <option value="sweets">حلويات ومأكولات</option>
+                <option value="crafts">حرف ومنتجات تقليدية</option>
+                <option value="general">متجر عام</option>
+              </select>
+            </label>
+            <label class="field"><span>الولاية / المدينة</span>
+              <input id="fCity" type="text" maxlength="30" placeholder="مثال: الجزائر العاصمة" autocomplete="off">
+            </label>
+          </div>
+          <div class="field-row">
+            <label class="field"><span>رقم واتساب لاستقبال الطلبات</span>
+              <input id="fWhatsapp" type="tel" inputmode="tel" maxlength="16" placeholder="05xxxxxxxx" autocomplete="off">
+              <small>الطلبات توصلك هنا. خليه فارغ إذا تحب الملخص برك.</small>
+            </label>
+            <label class="field"><span>رقم هاتف للزبائن (اختياري)</span>
+              <input id="fPhone" type="tel" inputmode="tel" maxlength="16" placeholder="05xxxxxxxx" autocomplete="off">
+            </label>
+          </div>
+          <div class="field-row three">
+            <label class="field"><span>توصيل للمنزل (دج)</span>
+              <input id="fShipHome" type="number" min="0" step="50" inputmode="numeric">
+            </label>
+            <label class="field"><span>توصيل للمكتب (دج)</span>
+              <input id="fShipOffice" type="number" min="0" step="50" inputmode="numeric">
+            </label>
+            <label class="field"><span>توصيل مجاني فوق (دج)</span>
+              <input id="fFreeOver" type="number" min="0" step="100" inputmode="numeric">
+              <small>0 = ما كاش توصيل مجاني</small>
+            </label>
+          </div>
+          <label class="field"><span>العنوان الرئيسي في واجهة متجرك</span>
+            <input id="fHeadline" type="text" maxlength="70" placeholder="مثال: لكل رائحة حكاية" autocomplete="off">
+          </label>
+          <label class="field"><span>قصة متجرك (سطرين يبيعو قبل المنتج)</span>
+            <textarea id="fStory" rows="3" maxlength="280" placeholder="احكِ للزبون علاش منتجك مختلف وكيفاش يوصلو"></textarea>
+          </label>
+          <label class="field"><span>ثلاث مميزات، مفصولة بفاصلة</span>
+            <input id="fHighlights" type="text" maxlength="120" placeholder="جودة متحققة، توصيل سريع، الدفع عند الاستلام" autocomplete="off">
+          </label>
+          <label class="check"><input id="fCod" type="checkbox"> <span>الدفع عند الاستلام مفعّل</span></label>
+          <label class="check"><input id="fReturns" type="checkbox"> <span>نقبل الاستبدال عند وجود عيب</span></label>
+          <div class="panel-actions">
+            <button type="button" class="btn btn-green" data-goto="design">التالي: التصميم</button>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="design">
+          <p class="panel-label">القالب</p>
+          <div class="template-grid" id="templateGrid"></div>
+          <p class="panel-label">لون المتجر الرئيسي</p>
+          <div class="swatches" id="swatches"></div>
+          <label class="field color-field"><span>ولا اختار لونك بنفسك</span>
+            <input id="fColor" type="color">
+          </label>
+          <p class="panel-label">طريقة عرض المنتجات</p>
+          <div class="seg" id="layoutSeg" role="group" aria-label="طريقة عرض المنتجات">
+            <button type="button" data-layout="grid" class="is-on">شبكة</button>
+            <button type="button" data-layout="list">قائمة</button>
+            <button type="button" data-layout="featured">منتج مميز</button>
+          </div>
+          <div class="panel-actions">
+            <button type="button" class="btn btn-ghost" data-goto="store">رجوع</button>
+            <button type="button" class="btn btn-green" data-goto="products">التالي: المنتجات</button>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="products">
+          <div class="products-head">
+            <p class="panel-label">منتجاتك <span id="productCount" class="count-badge"></span></p>
+            <div class="products-tools">
+              <button type="button" class="btn btn-ghost btn-sm" id="loadPreset">منتجات نموذجية للقطاع</button>
+              <button type="button" class="btn btn-green btn-sm" id="addProduct">+ منتج جديد</button>
+            </div>
+          </div>
+          <div id="productList" class="product-list"></div>
+          <p class="hint">الصورة: اختار رمزاً، ولا حط رابط صورة منتجك إذا عندك. السعر القديم اختياري ويبان مشطوباً.</p>
+          <div class="panel-actions">
+            <button type="button" class="btn btn-ghost" data-goto="design">رجوع</button>
+            <button type="button" class="btn btn-green" data-goto="publish">التالي: النشر</button>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="publish">
+          <div class="publish-box">
+            <h3>رابط متجرك جاهز</h3>
+            <p>الرابط هذا فيه متجرك كامل. ابعثو في فيسبوك، إنستغرام ولا واتساب، والزبون يطلب منو مباشرة.</p>
+            <div class="link-row">
+              <input id="shareLink" type="text" readonly aria-label="رابط متجرك">
+              <button type="button" class="btn btn-green btn-sm" id="copyLink">نسخ الرابط</button>
+            </div>
+            <p class="hint" id="linkHint"></p>
+            <div class="publish-actions">
+              <button type="button" class="btn btn-amber" id="openStore">افتح متجرك كيما يشوفو الزبون</button>
+              <button type="button" class="btn btn-ghost" id="downloadStore">حمّل متجرك ملف HTML مستقل</button>
+            </div>
+            <p class="hint">الملف المستقل يخدم وحدو بلا منصة أسواق: تقدر تستضيفو في أي بلاصة ولا تبعثو كملف.</p>
+          </div>
+          <div class="publish-box">
+            <h3>متاجري المحفوظة</h3>
+            <p>احفظ نسخة من متجرك هنا باش ترجعلها وتعدّلها وقت ما تحب. الحفظ في متصفحك برك.</p>
+            <div class="publish-actions">
+              <button type="button" class="btn btn-green btn-sm" id="saveStore">احفظ المتجر الحالي</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="newStore">متجر جديد فارغ</button>
+            </div>
+            <ul id="savedStores" class="saved-list"></ul>
+          </div>
+          <div class="panel-actions">
+            <button type="button" class="btn btn-ghost" data-goto="products">رجوع للمنتجات</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="preview-wrap">
+        <div class="preview-bar">
+          <span class="preview-title">معاينة حية</span>
+          <div class="seg seg-sm" id="deviceSeg" role="group" aria-label="حجم المعاينة">
+            <button type="button" data-device="phone" class="is-on">هاتف</button>
+            <button type="button" data-device="desktop">حاسوب</button>
+          </div>
+        </div>
+        <div class="preview-frame is-phone" id="previewFrame">
+          <div id="preview"></div>
+        </div>
+        <p class="hint center">جرّب بنفسك: زيد منتج للسلة وكمل الطلب كيما الزبون.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="templates">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>قوالب لكل سوق</h2>
+      <p>كل قالب يجي بمنتجات نموذجية لقطاعو. اضغط على قالب ويتركّب في المنشئ مباشرة، ومن بعد عدّل على ذوقك.</p>
+    </div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section class="section features-section" id="features">
+  <div class="wrap">
+    <div class="section-head light">
+      <h2>واش يدير لك أسواق؟</h2>
+      <p>الحوايج اللي يحتاجها التاجر في الجزائر والمغرب العربي، بلا تعقيد المنصات العالمية وبلا اشتراك بالدولار.</p>
+    </div>
+    <div class="features">
+      <article><h3>الدفع عند الاستلام</h3><p>الزبون يطلب بلا حساب وبلا بطاقة، ويخلّص كي يوصلو المنتج. هذي هي طريقة الشراء الأولى عندنا.</p></article>
+      <article><h3>طلبات في واتساب</h3><p>كل طلب يوصلك رسالة منظمة: المنتجات، الكميات، المجموع، وبيانات الزبون. تأكد بالهاتف واشحن.</p></article>
+      <article><h3>توصيل بالولايات</h3><p>الولايات الـ69 في نموذج الطلب، بسعر للمنزل وسعر للمكتب، وتوصيل مجاني فوق الحد اللي تختارو.</p></article>
+      <article><h3>رابط نشر فوري</h3><p>متجرك يتنشر برابط واحد تبعثو وين تحب، بلا استضافة وبلا دومين وبلا انتظار موافقة.</p></article>
+      <article><h3>متجرك ملكك</h3><p>حمّل متجرك ملف HTML مستقل يخدم وحدو في أي استضافة. ما راكش مربوط بينا ولا بأي منصة.</p></article>
+      <article><h3>بلا عمولة</h3><p>مبيعاتك ليك كاملة. ما ناخذوش نسبة من طلباتك وما كاش اشتراك شهري في النسخة الحالية.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>كيفاش تخدم؟</h2>
+    </div>
+    <ol class="how">
+      <li><span>1</span><div><h3>ابنِ</h3><p>سمّي متجرك، اختار قالب، وحط منتجاتك بأسعارها. المعاينة تتبدّل مع كل حرف تكتبو.</p></div></li>
+      <li><span>2</span><div><h3>انشر</h3><p>انسخ رابط متجرك وانشرو في صفحتك ولا قصصك، ولا حمّل الملف المستقل واستضيفو بنفسك.</p></div></li>
+      <li><span>3</span><div><h3>استقبل الطلبات</h3><p>الطلب يوصلك في واتساب بكل التفاصيل. أكّد مع الزبون، اشحن، وخلّص عند الاستلام.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section pricing-section" id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>السعر</h2>
+      <p>بسيط وواضح، بلا مفاجآت.</p>
+    </div>
+    <div class="pricing">
+      <article class="price-card is-main">
+        <h3>الأساسية</h3>
+        <p class="price"><strong>0 دج</strong><span>للأبد في النسخة الحالية</span></p>
+        <ul>
+          <li>متاجر ومنتجات بلا حد عملي</li>
+          <li>كل القوالب والألوان</li>
+          <li>دفع عند الاستلام وطلبات واتساب</li>
+          <li>رابط نشر + تحميل ملف مستقل</li>
+          <li>بلا عمولة على المبيعات</li>
+        </ul>
+        <a class="btn btn-green" href="#builder">ابدأ مجاناً</a>
+      </article>
+      <article class="price-card">
+        <h3>الاحترافية</h3>
+        <p class="price"><strong>قريباً</strong><span>قيد التحضير</span></p>
+        <ul>
+          <li>دومين خاص بمتجرك</li>
+          <li>لوحة طلبات وإحصائيات</li>
+          <li>حسابات للزبائن وكوبونات خصم</li>
+          <li>دفع إلكتروني بالذهبية وCIB</li>
+        </ul>
+        <p class="hint">ما نبيعوش وعود: كي تجهز، نعلنو عليها هنا وفي صفحة HiTech AI.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <div class="section-head">
+      <h2>أسئلة تتكرر</h2>
+    </div>
+    <div class="faq">
+      <details><summary>لازم نعرف البرمجة؟</summary><p>لا. تعمّر خانات، تختار قالب ولون، وتزيد منتجاتك. المنشئ يدير الباقي، والمعاينة توريك النتيجة قبل النشر.</p></details>
+      <details><summary>كيفاش يوصلو الطلبات؟</summary><p>الزبون يعمّر نموذج طلب قصير: الاسم، الهاتف، الولاية والبلدية. إذا حطيت رقم واتساب، الطلب يتحوّل رسالة منظمة توصلك مباشرة. بلا واتساب، يبان ملخص جاهز للنسخ عند الزبون.</p></details>
+      <details><summary>وين تتخزّن بيانات متجري؟</summary><p>في متصفحك أنت، وفي رابط النشر نفسه. ما عندناش خادم يجمع متاجرك في النسخة الحالية، ولهذا الرابط يطوال كي تكثر المنتجات. إذا حبيت نسخة نظيفة مستقلة، حمّل ملف HTML.</p></details>
+      <details><summary>نقدر نبدّل متجري بعد النشر؟</summary><p>إيه، عدّل في المنشئ وانسخ الرابط الجديد وانشرو. الرابط القديم يبقى يخدم بالنسخة القديمة، خاطر البيانات داخل الرابط نفسه.</p></details>
+      <details><summary>كاين دفع إلكتروني بالذهبية؟</summary><p>مازال. النسخة الحالية مبنية على الدفع عند الاستلام، وهو اللي يخدم أغلب التجار عندنا. الدفع الإلكتروني في خطة النسخة الاحترافية.</p></details>
+      <details><summary>شكون بنى أسواق؟</summary><p>HiTech AI، مشروع جزائري للتقنية والذكاء الاصطناعي. تابعنا في فيسبوك باش توصلك القوالب والمميزات الجديدة.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-inner">
+    <h2>سوقك يستنى فيك أونلاين.</h2>
+    <p>خمس دقائق من دروك، متجرك يقدر يكون منشوراً ويستقبل أول طلب.</p>
+    <a class="btn btn-amber btn-lg" href="#builder">أنشئ متجري الآن</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="36" height="36">
+      <span class="brand-text"><strong>أسواق</strong><small>Aswaq · منشئ المتاجر الإلكترونية</small></span>
+    </div>
+    <p>صُنع في الجزائر بواسطة <strong>HiTech AI</strong> — تقنية وذكاء اصطناعي.</p>
+    <nav aria-label="روابط التذييل">
+      <a href="#builder">المنشئ</a><a href="#templates">القوالب</a><a href="#faq">الأسئلة</a>
+    </nav>
+  </div>
+</footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js?v=2"></script>
+</body>
+</html>
